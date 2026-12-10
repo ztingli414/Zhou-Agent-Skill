@@ -1,0 +1,54 @@
+[
+  {
+    "round": "t1-round1",
+    "tool": "image_gen.imagegen",
+    "arguments": {
+      "prompt": "Only make a tiny local texture patch on the existing image: change the visible vertical facade of the broad rectangular block in the central foreground to pale terracotta brick. Keep its roof gray. Treat the supplied image as the edit target, not as inspiration for a new rendering.\nNormal test T1, round 1. Input: examples/input/site-perspective.png. Use case: precise-object-edit. The target front facade is approximately the quadrilateral (460,501), (638,493), (639,567), (460,575) in the 1200x800 source; include only its visible vertical side face if present, never its roof or neighboring blocks. Apply a subtle flat pale terracotta brick surface within those existing boundaries.\nLock checkpoints: the target gray roof corners around (459,445), (615,441), (638,493), (460,501); the tall left block and its stepped silhouette; the detached right-hand block group and all gaps; all rear blocks. Preserve the original 3:2 aspect ratio, framing, elevated oblique view, parallel edge directions, every silhouette and boundary, and absence of openings. Preserve every non-target face's original gray light/dark partition and the uniform pale background. No new shadows, gradients, background texture, geometry, openings, objects, or photorealistic rerendering. Output one PNG.",
+      "referenced_image_paths": [
+        "<REPO>/examples/input/site-perspective.png"
+      ]
+    },
+    "output_hint": "Generated images are saved to <IMAGEGEN_OUTPUT>/01a259c3-3b6d-7d93-9098-9622773b3c38 as <IMAGEGEN_OUTPUT>/01a259c3-3b6d-7d93-9098-9622773b3c38/exec-9869a109-668e-47ee-bf6a-2b4adebeef3d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "result": "failed",
+    "saved_png": "t1-round1-failed.png"
+  },
+  {
+    "round": "t1-round2",
+    "tool": "image_gen.imagegen",
+    "arguments": {
+      "prompt": "Make only a small 2D local texture repair: paste a flat pale terracotta brick pattern onto the existing central foreground broad rectangular block's vertical facade. Retain the source pixels visually everywhere else. This is an edit of an existing flat-color diagram, not a render.\nNormal test T1, retry round 2. Edit target: examples/input/site-perspective.png, original 1200x800, aspect 3:2. Target facade corners approximately (460,501), (638,493), (639,567), (460,575); its narrow visible vertical side may receive the same material, but the gray roof must remain untouched. Keep the brick texture subtle and flat.\nCritical correction from the failed first attempt: do not add gradients to the large left facade or any gray face; do not add cloudy texture or a vignette to the uniform background. Keep every existing flat region truly flat. Preserve the target roof's four corners, left tall block's steps and silhouette, right detached blocks and gaps, rear blocks, original gray face brightness partitions, all edges, framing, parallel perspective directions, and the absence of openings. No geometry changes, new shadows, lighting effects, new texture outside the target facade, smoothing into gradients, or rerendering. Output one PNG at the original aspect ratio.",
+      "referenced_image_paths": [
+        "<REPO>/examples/input/site-perspective.png"
+      ]
+    },
+    "output_hint": "Generated images are saved to <IMAGEGEN_OUTPUT>/01a259c3-3b6d-7d93-9098-9622773b3c38 as <IMAGEGEN_OUTPUT>/01a259c3-3b6d-7d93-9098-9622773b3c38/exec-81914bf2-d368-43e3-955e-69b6843cfed2.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "result": "failed",
+    "saved_png": "t1-round2-failed.png"
+  },
+  {
+    "round": "t2-round1",
+    "tool": "image_gen.imagegen",
+    "arguments": {
+      "prompt": "Only apply a very slight warm white-balance adjustment to this entire existing image as a two-dimensional color-correction object. Map each existing flat color to a slightly warmer flat color uniformly across the image. Do not rerender the scene.\nNormal test T2, round 1. Use case: lighting-weather, restricted to 2D white balance only. Edit target: examples/input/site-perspective.png, 1200x800, 3:2. Keep the original flat-color regions and their exact boundaries. Equal source colors must remain equal after correction; preserve relative brightness partitions. Keep the background perfectly uniform, merely slightly warmer.\nLocked checkpoints: central foreground broad block roof corners and vertical facade outline; left tall block stepped silhouette; right detached block group and the gaps between blocks; rear block outlines. Preserve every block, all edges, original framing and aspect ratio, elevated oblique parallel perspective, and no visible openings. No new shadows, ambient occlusion, gradients, texture, noise, lighting direction, sun, reflections, geometry, or materials. No photorealism or scene regeneration. Output one PNG.",
+      "referenced_image_paths": [
+        "<REPO>/examples/input/site-perspective.png"
+      ]
+    },
+    "output_hint": "Generated images are saved to <IMAGEGEN_OUTPUT>/01a259c3-3b6d-7d93-9098-9622773b3c38 as <IMAGEGEN_OUTPUT>/01a259c3-3b6d-7d93-9098-9622773b3c38/exec-83b7e6f7-ad50-489f-90ec-e767fa226e18.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "result": "failed",
+    "saved_png": "t2-round1-failed.png"
+  },
+  {
+    "round": "t2-round2",
+    "tool": "image_gen.imagegen",
+    "arguments": {
+      "prompt": "Apply only a tiny uniform warm white-balance correction to the supplied existing 2D flat-color image. Treat it as a raster diagram to color-correct, never a 3D scene to render. Preserve each flat region as one constant color and preserve every boundary exactly. The sole allowed change is slightly warmer RGB colors.\nNormal test T2, retry round 2. Original edit target: examples/input/site-perspective.png (1200x800, 3:2). Correct the first attempt's failures: the large left vertical facade and central foreground vertical facade must remain completely flat with no brightness gradient; the background must remain one uniform color with no mottling, vignette, or texture. Use a spatially uniform color mapping so identical input colors have identical output colors.\nLock the central foreground roof's four corners and facade outline, left tall block stepped edges, detached right block group and gaps, and rear block silhouettes. Keep all existing light/dark partitions, original framing, aspect ratio, elevated oblique parallel edge directions, every building shape, and absence of openings. Do not add shadows, texture, noise, gradients, ambient occlusion, material detail, sun direction, reflections, or any geometry change. Do not rerender. Output one PNG.",
+      "referenced_image_paths": [
+        "<REPO>/examples/input/site-perspective.png"
+      ]
+    },
+    "output_hint": "Generated images are saved to <IMAGEGEN_OUTPUT>/01a259c3-3b6d-7d93-9098-9622773b3c38 as <IMAGEGEN_OUTPUT>/01a259c3-3b6d-7d93-9098-9622773b3c38/exec-5464f69a-441c-44a3-964c-c06c8bdec9f8.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "result": "failed",
+    "saved_png": "t2-round2-failed.png"
+  }
+]

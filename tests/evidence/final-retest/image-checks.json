@@ -1,0 +1,123 @@
+[
+  {
+    "file": "examples/input/site-perspective.png",
+    "background_sample_box": [
+      78,
+      39,
+      273,
+      156
+    ],
+    "mean_RGB": [
+      244.0,
+      246.0,
+      248.0
+    ],
+    "stddev_RGB": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sha256": "01a4554915e5c71b57978348b95b26dcd3d87d66d0e8525f90ccf653ff7a2685",
+    "size": [
+      1200,
+      800
+    ]
+  },
+  {
+    "file": "tests/evidence/final-retest/t1-round1.png",
+    "background_sample_box": [
+      99,
+      50,
+      350,
+      199
+    ],
+    "mean_RGB": [
+      243.39324580871147,
+      244.3394208401294,
+      246.3015053878446
+    ],
+    "stddev_RGB": [
+      0.5325204289021039,
+      0.5352214374365343,
+      0.5367388488319893
+    ],
+    "sha256": "7e9efa9a277a0cfe1e3093e3bd3bda9d647394c6af13c582ebac24b19cdd287a",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "tests/evidence/final-retest/t1-round2.png",
+    "background_sample_box": [
+      99,
+      50,
+      350,
+      199
+    ],
+    "mean_RGB": [
+      240.0593063985668,
+      242.14644776598305,
+      245.57731490146796
+    ],
+    "stddev_RGB": [
+      0.5343981568899778,
+      0.5418131361688672,
+      0.5086537934434128
+    ],
+    "sha256": "db8e26573edb213ca673e9fdaa54cc6dfb7a1f3fcdd0232e4351373ce1c01548",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "tests/evidence/final-retest/t2-round1.png",
+    "background_sample_box": [
+      99,
+      50,
+      350,
+      199
+    ],
+    "mean_RGB": [
+      253.27626407123185,
+      245.94967779887162,
+      239.6472900344929
+    ],
+    "stddev_RGB": [
+      0.5352775814977305,
+      0.5366159954538018,
+      0.5261778157588765
+    ],
+    "sha256": "80c3b3aa81b8b939a4c1e93d850e1143c1b0ed7311f6c5014396691589293854",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "tests/evidence/final-retest/t2-round2.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "format": "PNG",
+    "background_sample_box": [
+      99,
+      50,
+      350,
+      199
+    ],
+    "mean_RGB": [
+      253.01037460894676,
+      245.63512393379503,
+      239.42920933714805
+    ],
+    "stddev_RGB": [
+      0.5269286526305632,
+      0.4998168385813991,
+      0.5316862090325124
+    ],
+    "sha256": "c84453425673c8c2e543f2132b2d7808dc23d6e323ea41a8bb533f1561237b4c"
+  }
+]

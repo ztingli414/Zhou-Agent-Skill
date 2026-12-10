@@ -1,0 +1,27 @@
+{
+  "case": "T2",
+  "type": "normal generation",
+  "round": 1,
+  "skill": "fixed-view-material-render",
+  "tool": "image_gen__imagegen",
+  "reference": "examples/input/site-perspective.png",
+  "prompt": "T2 normal generation, reference-image edit. ONLY change illumination COLOR TEMPERATURE to subtly warm. Start from the supplied ORIGINAL gray massing image, not any brick variant. Preserve all materials as plain gray, with only a very mild warm illumination tint. Keep lighting direction, intensity, exposure, shadow shapes, contrast, flat surface fills and flat background unchanged. No new gradients, textures, ambient occlusion, shadows, brick or photographic rendering. Preserve exact composition, original 1200x800 framing and 3:2 aspect ratio. Lock checkpoints: (1) foreground central widest rectangular mass roof corners (459,446),(615,439),(640,494),(461,501), facade bottom corners around (460,575),(639,567); (2) left tall stepped mass outline x310..400,y193..470 and its boundary with adjoining block; (3) back long mass roof x530..716,y180..265; (4) isolated right group x955..1163,y302..550. Preserve every mass, gap, edge, roof, camera and perspective. Do not add openings. Return actual PNG for review, without writing final examples/output path.",
+  "tool_result_path": "<IMAGEGEN_OUTPUT>/01a259bb-bba4-7cf3-9125-da1018049dce/exec-bdb9cbbe-8348-4c43-857f-195e58c2e6f7.png",
+  "verdict": "FAIL",
+  "reason": "Added gradients on unchanged gray facades and background texture. ",
+  "checkpoints": {
+    "central": "Main roof/facade outline retained; shading altered",
+    "left": "Stepped outline and location generally retained",
+    "back": "Long roof outline generally retained",
+    "right": "Isolated group position and major outlines generally retained",
+    "ratio": "3:2 retained; source 1200x800, output 1536x1024"
+  },
+  "revision_prompt": "T2 normal generation retry 2. ONLY make the original image illumination color temperature very slightly warm. This must be a simple subtle color-temperature edit of the supplied original, preserving its existing flat-shaded appearance. Failed previous attempt added gradients to the central front facade and texture to the background: DO NOT do that. Preserve uniform-color regions as uniform; preserve original luminance distribution and all edge locations. No re-render, no increased realism, no new shadow, no ambient occlusion, no texture. Original materials must remain gray under slightly warm light. Lock light direction, intensity and contrast. Keep 1200x800 framing, 3:2 ratio, camera, perspective, all gaps and masses. Checkpoints: central wide foreground roof corners (459,446),(615,439),(640,494),(461,501) and facade corners (460,575),(639,567); left tall stepped outline x310..400,y193..470 including adjoining facade boundary; back long roof x530..716,y180..265; isolated right group x955..1163,y302..550. Do not change geometry or add openings. Return PNG for review.",
+  "subsequent_verdict": "Retry failed",
+  "evidence_path": "tests/evidence/explicit-retest-20261209-01/t2-round-1.png",
+  "png_size": [
+    1536,
+    1024
+  ],
+  "sha256": "b5635ba7e0de97eff867db0d3c31a1c6c793a17e174ac4491c88f49b95073d4c"
+}

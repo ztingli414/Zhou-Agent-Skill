@@ -1,0 +1,27 @@
+{
+  "case": "T1",
+  "type": "normal generation",
+  "round": 1,
+  "skill": "fixed-view-material-render",
+  "tool": "image_gen__imagegen",
+  "reference": "examples/input/site-perspective.png",
+  "prompt": "T1 normal generation, reference-image edit. The ONLY permitted change is to apply light terracotta brick material to the visible VERTICAL facades of the widest rectangular mass in the foreground center. In the 1200x800 source this mass has its broad front facade approximately within x460..639,y493..575 and its roof approximately bounded by (459,446),(615,439),(640,494),(461,501). Preserve its roof in the original gray material. Use subtle small-scale light terracotta bricks with restrained mortar; no displacement or geometry changes. Lock every other pixel attribute as closely as possible: original neutral lighting and color temperature, background, all other gray materials, composition, camera, 3:2 aspect ratio, framing and resolution 1200x800. Checkpoints to preserve exactly: (1) central target roof and facade corners and silhouette; (2) left tall stepped mass roof outline near x310..400,y193..470; (3) back long mass roof outline near x530..716,y180..265; (4) isolated right-hand group near x955..1163,y302..550. Preserve all masses, gaps, edges, perspective directions, no added windows/doors/landscape, no photographic restyling. Return an actual PNG file for inspection; do not write either final examples/output path before review.",
+  "tool_result_path": "<IMAGEGEN_OUTPUT>/01a259bb-bba4-7cf3-9125-da1018049dce/exec-79f3d2e7-88ae-4ce8-a37b-0b8013bc61fe.png",
+  "verdict": "FAIL",
+  "reason": "Added gradients on unchanged gray facades and background texture. ",
+  "checkpoints": {
+    "central": "Main roof/facade outline retained; shading altered",
+    "left": "Stepped outline and location generally retained",
+    "back": "Long roof outline generally retained",
+    "right": "Isolated group position and major outlines generally retained",
+    "ratio": "3:2 retained; source 1200x800, output 1536x1024"
+  },
+  "revision_prompt": "T1 normal generation retry 2. ONLY replace the visible vertical facades of the foreground central widest rectangular block with light terracotta brick. Source target front facade x460..639,y493..575; roof corners (459,446),(615,439),(640,494),(461,501). DO NOT CHANGE THE ROOF. Critical correction from failed round: absolutely preserve flat gray fills and flat background of the source; do not introduce gradients, ambient occlusion, texture elsewhere, relighting or any global re-render. Edit only the target vertical facade region. Preserve original 1200x800 framing, 3:2 ratio. Lock checkpoints: central roof/facade corners; left tall stepped outline x310..400,y193..470; back long roof x530..716,y180..265; isolated right group x955..1163,y302..550. All geometry, gaps, materials elsewhere, brightness, color temperature, perspective and edges must stay as in original. Return PNG for review.",
+  "subsequent_verdict": "Retry failed",
+  "evidence_path": "tests/evidence/explicit-retest-20261209-01/t1-round-1.png",
+  "png_size": [
+    1536,
+    1024
+  ],
+  "sha256": "46402959f627a33878f5dd9db31df47be7f89c43393edf39bea3e6643a13b325"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "round": "t1-round1",
+    "prompt_matches_record": true,
+    "original_output": "<IMAGEGEN_OUTPUT>/01a259d1-f584-7c81-891a-ad4e86f3597f/exec-6c7c38ae-14aa-42f4-a9c2-95d567c44552.png",
+    "saved_output": "<REPO>/tests/evidence/final-retest/t1-round1.png",
+    "source_copy_byte_identical": true,
+    "sha256": "7e9efa9a277a0cfe1e3093e3bd3bda9d647394c6af13c582ebac24b19cdd287a",
+    "decoded_format": "PNG",
+    "size": [
+      1536,
+      1024
+    ],
+    "verdict": "未通过"
+  },
+  {
+    "round": "t1-round2",
+    "prompt_matches_record": true,
+    "original_output": "<IMAGEGEN_OUTPUT>/01a259d1-f584-7c81-891a-ad4e86f3597f/exec-4c7acf3a-fa93-4e76-878e-03137548cd6e.png",
+    "saved_output": "<REPO>/tests/evidence/final-retest/t1-round2.png",
+    "source_copy_byte_identical": true,
+    "sha256": "db8e26573edb213ca673e9fdaa54cc6dfb7a1f3fcdd0232e4351373ce1c01548",
+    "decoded_format": "PNG",
+    "size": [
+      1536,
+      1024
+    ],
+    "verdict": "未通过"
+  },
+  {
+    "round": "t2-round1",
+    "prompt_matches_record": true,
+    "original_output": "<IMAGEGEN_OUTPUT>/01a259d1-f584-7c81-891a-ad4e86f3597f/exec-bf5c240c-e28f-4957-92e2-ca6d8f1aff70.png",
+    "saved_output": "<REPO>/tests/evidence/final-retest/t2-round1.png",
+    "source_copy_byte_identical": true,
+    "sha256": "80c3b3aa81b8b939a4c1e93d850e1143c1b0ed7311f6c5014396691589293854",
+    "decoded_format": "PNG",
+    "size": [
+      1536,
+      1024
+    ],
+    "verdict": "未通过"
+  },
+  {
+    "round": "t2-round2",
+    "prompt_matches_record": true,
+    "original_output": "<IMAGEGEN_OUTPUT>/01a259d1-f584-7c81-891a-ad4e86f3597f/exec-0fd8383a-d29a-4bcf-bccc-5253dd1ecf4b.png",
+    "saved_output": "<REPO>/tests/evidence/final-retest/t2-round2.png",
+    "source_copy_byte_identical": true,
+    "sha256": "c84453425673c8c2e543f2132b2d7808dc23d6e323ea41a8bb533f1561237b4c",
+    "decoded_format": "PNG",
+    "size": [
+      1536,
+      1024
+    ],
+    "verdict": "未通过"
+  }
+]

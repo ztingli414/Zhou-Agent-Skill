@@ -1,0 +1,24 @@
+[
+  {
+    "path": "examples/output/t1-presentation.png",
+    "tool_file": "exec-724a114a-c5eb-4803-ac94-1dd7f678cfce.png",
+    "format": "PNG",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "92e9ee540191eb9dddd12a780a4bd9f80a87cfae6402e8226c530af865eb7179",
+    "byte_identical_to_tool_result": true
+  },
+  {
+    "path": "examples/output/t2-presentation.png",
+    "tool_file": "exec-cbb84f8e-9a3c-41e9-9cf6-fc4fcfc036a4.png",
+    "format": "PNG",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "4c13f0021833fef593e2c602c09d19000ca1c8d9ba1bf9e4e01752367467f76e",
+    "byte_identical_to_tool_result": true
+  }
+]

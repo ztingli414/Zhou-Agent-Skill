@@ -1,0 +1,6 @@
+Tool: image_gen.imagegen
+referenced_image_paths: <REPO>/examples/input/site-perspective.png
+prompt: t1-round1-prompt.txt 的完整原文
+Generated images are saved to <IMAGEGEN_OUTPUT>/01a259d9-0c69-7d72-8b2e-45636883faf2 as <IMAGEGEN_OUTPUT>/01a259d9-0c69-7d72-8b2e-45636883faf2/exec-724a114a-c5eb-4803-ac94-1dd7f678cfce.png by default.
+If you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.
+The generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.

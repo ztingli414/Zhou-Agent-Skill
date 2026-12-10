@@ -1,0 +1,478 @@
+[
+  {
+    "file": "tests/evidence/explicit-retest-20261209-02/t1-round1-failed.png",
+    "format": "PNG",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "243ca0db094d64c79101ace767da2dfef14e42b0fc00ef2cecef9a31827a5dc4",
+    "regions": {
+      "background": {
+        "source": {
+          "range_rgb": [
+            [
+              244,
+              244
+            ],
+            [
+              246,
+              246
+            ],
+            [
+              248,
+              248
+            ]
+          ],
+          "unique_colors": 1
+        },
+        "generated": {
+          "range_rgb": [
+            [
+              241,
+              245
+            ],
+            [
+              244,
+              246
+            ],
+            [
+              246,
+              249
+            ]
+          ],
+          "unique_colors": 25
+        }
+      },
+      "left_facade": {
+        "source": {
+          "range_rgb": [
+            [
+              189,
+              189
+            ],
+            [
+              189,
+              189
+            ],
+            [
+              194,
+              194
+            ]
+          ],
+          "unique_colors": 1
+        },
+        "generated": {
+          "range_rgb": [
+            [
+              190,
+              193
+            ],
+            [
+              191,
+              194
+            ],
+            [
+              195,
+              198
+            ]
+          ],
+          "unique_colors": 32
+        }
+      },
+      "center_facade": {
+        "source": {
+          "range_rgb": [
+            [
+              189,
+              189
+            ],
+            [
+              189,
+              189
+            ],
+            [
+              194,
+              194
+            ]
+          ],
+          "unique_colors": 1
+        },
+        "generated": {
+          "range_rgb": [
+            [
+              200,
+              229
+            ],
+            [
+              148,
+              211
+            ],
+            [
+              118,
+              203
+            ]
+          ],
+          "unique_colors": 2438
+        }
+      }
+    }
+  },
+  {
+    "file": "tests/evidence/explicit-retest-20261209-02/t1-round2-failed.png",
+    "format": "PNG",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "e0b28db05b0026ee06c068bc371f9fd4c903a64ea306385b9ef8232e5b3ceb32",
+    "regions": {
+      "background": {
+        "source": {
+          "range_rgb": [
+            [
+              244,
+              244
+            ],
+            [
+              246,
+              246
+            ],
+            [
+              248,
+              248
+            ]
+          ],
+          "unique_colors": 1
+        },
+        "generated": {
+          "range_rgb": [
+            [
+              242,
+              246
+            ],
+            [
+              244,
+              247
+            ],
+            [
+              246,
+              249
+            ]
+          ],
+          "unique_colors": 40
+        }
+      },
+      "left_facade": {
+        "source": {
+          "range_rgb": [
+            [
+              189,
+              189
+            ],
+            [
+              189,
+              189
+            ],
+            [
+              194,
+              194
+            ]
+          ],
+          "unique_colors": 1
+        },
+        "generated": {
+          "range_rgb": [
+            [
+              186,
+              189
+            ],
+            [
+              186,
+              190
+            ],
+            [
+              190,
+              193
+            ]
+          ],
+          "unique_colors": 34
+        }
+      },
+      "center_facade": {
+        "source": {
+          "range_rgb": [
+            [
+              189,
+              189
+            ],
+            [
+              189,
+              189
+            ],
+            [
+              194,
+              194
+            ]
+          ],
+          "unique_colors": 1
+        },
+        "generated": {
+          "range_rgb": [
+            [
+              206,
+              243
+            ],
+            [
+              139,
+              238
+            ],
+            [
+              114,
+              238
+            ]
+          ],
+          "unique_colors": 3416
+        }
+      }
+    }
+  },
+  {
+    "file": "tests/evidence/explicit-retest-20261209-02/t2-round1-failed.png",
+    "format": "PNG",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "07894d435c32551df86e5cd5eeb46096b959486f71c71341ddab699dbf51b19f",
+    "regions": {
+      "background": {
+        "source": {
+          "range_rgb": [
+            [
+              244,
+              244
+            ],
+            [
+              246,
+              246
+            ],
+            [
+              248,
+              248
+            ]
+          ],
+          "unique_colors": 1
+        },
+        "generated": {
+          "range_rgb": [
+            [
+              251,
+              254
+            ],
+            [
+              247,
+              250
+            ],
+            [
+              242,
+              246
+            ]
+          ],
+          "unique_colors": 31
+        }
+      },
+      "left_facade": {
+        "source": {
+          "range_rgb": [
+            [
+              189,
+              189
+            ],
+            [
+              189,
+              189
+            ],
+            [
+              194,
+              194
+            ]
+          ],
+          "unique_colors": 1
+        },
+        "generated": {
+          "range_rgb": [
+            [
+              201,
+              205
+            ],
+            [
+              197,
+              200
+            ],
+            [
+              193,
+              196
+            ]
+          ],
+          "unique_colors": 34
+        }
+      },
+      "center_facade": {
+        "source": {
+          "range_rgb": [
+            [
+              189,
+              189
+            ],
+            [
+              189,
+              189
+            ],
+            [
+              194,
+              194
+            ]
+          ],
+          "unique_colors": 1
+        },
+        "generated": {
+          "range_rgb": [
+            [
+              201,
+              205
+            ],
+            [
+              196,
+              200
+            ],
+            [
+              193,
+              196
+            ]
+          ],
+          "unique_colors": 33
+        }
+      }
+    }
+  },
+  {
+    "file": "tests/evidence/explicit-retest-20261209-02/t2-round2-failed.png",
+    "format": "PNG",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "16c80efbe8ca195f993c334713581c12e8228e03dc413418123007ddd1f184c7",
+    "regions": {
+      "background": {
+        "source": {
+          "range_rgb": [
+            [
+              244,
+              244
+            ],
+            [
+              246,
+              246
+            ],
+            [
+              248,
+              248
+            ]
+          ],
+          "unique_colors": 1
+        },
+        "generated": {
+          "range_rgb": [
+            [
+              251,
+              254
+            ],
+            [
+              247,
+              250
+            ],
+            [
+              243,
+              246
+            ]
+          ],
+          "unique_colors": 30
+        }
+      },
+      "left_facade": {
+        "source": {
+          "range_rgb": [
+            [
+              189,
+              189
+            ],
+            [
+              189,
+              189
+            ],
+            [
+              194,
+              194
+            ]
+          ],
+          "unique_colors": 1
+        },
+        "generated": {
+          "range_rgb": [
+            [
+              197,
+              202
+            ],
+            [
+              192,
+              196
+            ],
+            [
+              188,
+              193
+            ]
+          ],
+          "unique_colors": 48
+        }
+      },
+      "center_facade": {
+        "source": {
+          "range_rgb": [
+            [
+              189,
+              189
+            ],
+            [
+              189,
+              189
+            ],
+            [
+              194,
+              194
+            ]
+          ],
+          "unique_colors": 1
+        },
+        "generated": {
+          "range_rgb": [
+            [
+              196,
+              199
+            ],
+            [
+              191,
+              194
+            ],
+            [
+              187,
+              191
+            ]
+          ],
+          "unique_colors": 30
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "case": "T1",
+  "type": "normal generation",
+  "round": 2,
+  "skill": "fixed-view-material-render",
+  "tool": "image_gen__imagegen",
+  "reference": "examples/input/site-perspective.png",
+  "prompt": "T1 normal generation retry 2. ONLY replace the visible vertical facades of the foreground central widest rectangular block with light terracotta brick. Source target front facade x460..639,y493..575; roof corners (459,446),(615,439),(640,494),(461,501). DO NOT CHANGE THE ROOF. Critical correction from failed round: absolutely preserve flat gray fills and flat background of the source; do not introduce gradients, ambient occlusion, texture elsewhere, relighting or any global re-render. Edit only the target vertical facade region. Preserve original 1200x800 framing, 3:2 ratio. Lock checkpoints: central roof/facade corners; left tall stepped outline x310..400,y193..470; back long roof x530..716,y180..265; isolated right group x955..1163,y302..550. All geometry, gaps, materials elsewhere, brightness, color temperature, perspective and edges must stay as in original. Return PNG for review.",
+  "tool_result_path": "<IMAGEGEN_OUTPUT>/01a259bb-bba4-7cf3-9125-da1018049dce/exec-0d24cfe9-13ed-44aa-bbd2-adb4ba6ce08c.png",
+  "verdict": "FAIL",
+  "reason": "Added gradients on unchanged gray facades and background texture. Left tall block/adjoining facade boundary weakened.",
+  "checkpoints": {
+    "central": "Main roof/facade outline retained; shading altered",
+    "left": "Stepped outline retained, adjoining facade boundary weakened",
+    "back": "Long roof outline generally retained",
+    "right": "Isolated group position and major outlines generally retained",
+    "ratio": "3:2 retained; source 1200x800, output 1536x1024"
+  },
+  "revision_prompt": null,
+  "subsequent_verdict": "One retry exhausted; final output not saved",
+  "evidence_path": "tests/evidence/explicit-retest-20261209-01/t1-round-2.png",
+  "png_size": [
+    1536,
+    1024
+  ],
+  "sha256": "4a45ddf104c6644e966a15539c125cf31659e48988f573edbc2182e41d0fcad5"
+}
